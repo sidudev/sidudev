@@ -138,16 +138,6 @@
 
 ###
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [**Project One**](https://github.com/sidudev) | Short description here | `React` `JavaScript` |
-| [**Project Two**](https://github.com/sidudev) | Short description here | `Python` |
-| [**Project Three**](https://github.com/sidudev) | Short description here | `JavaScript` |
-
----
-
 ### 📫 Connect With Me
 
 <div align="center">
