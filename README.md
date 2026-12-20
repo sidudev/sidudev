@@ -1,16 +1,77 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sidudev/sidudev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1033,50:7c3aed,100:c084fc&height=230&section=header&text=SIDU%20DEV&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Gamer%20%7C%20Graphic%20Designer&descAlignY=60&descSize=18" width="100%" />
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+SIDU+DEV+%F0%9F%91%8B;Web+Developer;Graphic+Designer;Minecraft+%2F+Gaming+Community+Owner" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/><br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=sidudev&color=7c3aed&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/sidudev?style=for-the-badge&color=7c3aed&logo=github)
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 💻 Web developer who loves building clean, modern websites
+- 🎮 Gamer and owner of a **Minecraft / gaming community**
+- 🎨 Graphic designer: logos, banners and community branding
+- 🌱 Always learning and improving my skills
+- 📍 Based in **Sri Lanka 🇱🇰**
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-7c3aed?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-a855f7?style=for-the-badge&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-6d28d9?style=for-the-badge&logo=react&logoColor=white)
+![Git](https://img.shields.io/badge/Git-8b5cf6?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-5b21b6?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sidudev&show_icons=true&hide_border=true&title_color=c084fc&text_color=e9d5ff&icon_color=a855f7&bg_color=1e1033" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidudev&layout=compact&hide_border=true&title_color=c084fc&text_color=e9d5ff&bg_color=1e1033" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sidudev&hide_border=true&background=1e1033&ring=a855f7&fire=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&currStreakNum=ffffff&sideNums=ffffff&dates=c4b5fd" />
+
+</div>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**Project One**](https://github.com/sidudev) | Short description here | `React` `JavaScript` |
+| [**Project Two**](https://github.com/sidudev) | Short description here | `Python` |
+| [**Project Three**](https://github.com/sidudev) | Short description here | `JavaScript` |
+
+---
+
+### 📫 Connect With Me
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/Discord-7c3aed?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_ID)
+[![Instagram](https://img.shields.io/badge/Instagram-a855f7?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c084fc,50:7c3aed,100:1e1033&height=100&section=footer" width="100%" />
+
+</div>
