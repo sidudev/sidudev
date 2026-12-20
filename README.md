@@ -10,6 +10,14 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sidudev&color=7c3aed&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/sidudev?style=for-the-badge&color=7c3aed&logo=github)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsidudev&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=7c3aed&logo=github)
+![Last Commit](https://img.shields.io/github/last-commit/sidudev/sidudev?style=for-the-badge&color=7c3aed&label=LAST%20COMMIT)
+
+![Location](https://img.shields.io/badge/LOCATION-SRI%20LANKA-7c3aed?style=for-the-badge)
+![Role](https://img.shields.io/badge/ROLE-WEB%20DEVELOPER-7c3aed?style=for-the-badge&logo=react&logoColor=white)
+![Design](https://img.shields.io/badge/DESIGN-GRAPHIC%20DESIGNER-7c3aed?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Community](https://img.shields.io/badge/MINECRAFT-COMMUNITY%20OWNER-7c3aed?style=for-the-badge&logo=minecraft&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-7c3aed?style=for-the-badge)
 
 </div>
 
