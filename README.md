@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1033,50:7c3aed,100:c084fc&height=230&section=header&text=SIDU%20DEV&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Gamer%20%7C%20Graphic%20Designer&descAlignY=60&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+SIDU+DEV+%F0%9F%91%8B;Web+Developer;Graphic+Designer;Minecraft+%2F+Gaming+Community+Owner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+SIDU+DEV+%F0%9F%91%8B;Web+Developer;Python+%7C+JavaScript+%7C+React;Graphic+Designer+%F0%9F%8E%A8;Minecraft+%2F+Gaming+Community+Owner;Passionate+Gamer+%F0%9F%8E%AE;Building+cool+things+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
 </a>
 
 <br/><br/>
