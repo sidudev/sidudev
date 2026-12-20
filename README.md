@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1033,50:7c3aed,100:c084fc&height=230&section=header&text=SIDU%20DEV&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Web%20Developer%20%7C%20Gamer%20%7C%20Graphic%20Designer&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1033,50:7c3aed,100:c084fc&height=230&section=header&text=SIDU%20DEV&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Gamer%20%7C%20Graphic%20Designer&descAlignY=60&descSize=18" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1033,50:a855f7,100:1e1033&height=3" width="70%" />
 
@@ -61,36 +61,6 @@
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=sidudev&hide_border=true&background=1e1033&ring=a855f7&fire=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&currStreakNum=ffffff&sideNums=ffffff&dates=c4b5fd" />
-
-</div>
-
----
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sidudev/sidudev/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
-
-</div>
-
----
-
-### 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sidudev&bg_color=1e1033&color=e9d5ff&line=a855f7&point=ffffff&area=true&area_color=7c3aed&hide_border=true&radius=10" width="100%" />
-
-</div>
-
----
-
-### 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sidudev&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" />
 
 </div>
 
